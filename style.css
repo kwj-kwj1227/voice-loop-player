@@ -22,28 +22,29 @@ body {
     background-color: var(--bg-color);
     color: var(--text-primary);
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    /* Use column layout */
     align-items: center;
     min-height: 100vh;
-    /* Fallback for browsers that do not support dvh */
     min-height: 100dvh;
+    /* Dynamic viewport height */
     padding: 20px;
-    padding-bottom: calc(20px + env(safe-area-inset-bottom));
-    /* Safe area for iPhone */
+    padding-bottom: 140px;
+    /* Large padding to ensure content clears bottom bar */
     overflow-y: auto;
-    /* Allow vertically scrolling if needed */
+    /* Ensure scrolling is enabled */
+    -webkit-overflow-scrolling: touch;
 }
 
 .container {
+    margin: auto;
+    /* Center vertically and horizontally in available space */
     width: 100%;
     max-width: 400px;
     text-align: center;
     display: flex;
     flex-direction: column;
     gap: 30px;
-    /* Reduced gap slightly to fit better on small screens */
-    margin-bottom: 80px;
-    /* Extra space at bottom to avoid browser toolbars obscuring content */
 }
 
 header h1 {
