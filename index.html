@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Voice Loop Player (跳針錄音機)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Voice Loop Player</h1>
+            <p class="subtitle">跳針錄音機</p>
+        </header>
+
+        <main>
+            <div id="status-display" class="status-text">Ready</div>
+
+            <div class="visualizer-container">
+                <div id="pulse-ring" class="pulse-ring"></div>
+                <div id="mic-icon" class="icon">🎙️</div>
+            </div>
+
+            <div class="controls">
+                <button id="record-btn" class="control-btn record-btn">
+                    <span class="btn-icon">●</span>
+                    <span class="btn-text">Record</span>
+                </button>
+
+                <button id="play-btn" class="control-btn play-btn hidden">
+                    <span class="btn-icon">▶</span>
+                    <span class="btn-text">Loop</span>
+                </button>
+            </div>
+            
+            <button id="reset-btn" class="text-btn hidden">Re-record</button>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
